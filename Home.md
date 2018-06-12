@@ -37,3 +37,11 @@ Paso 2
 Paso 3
 
 <a href="https://ibb.co/kj0qQJ"><img src="https://preview.ibb.co/bzJMXy/paso_3.png" alt="paso_3" border="0"></a>
+
+Paso 4
+
+<a href="https://ibb.co/mtD5sy"><img src="https://preview.ibb.co/hQt5sy/paso_4.png" alt="paso_4" border="0"></a>
+
+Paso 5
+
+<a href="https://ibb.co/idh4kJ"><img src="https://preview.ibb.co/gxOYed/paso_5.png" alt="paso_5" border="0"></a>
