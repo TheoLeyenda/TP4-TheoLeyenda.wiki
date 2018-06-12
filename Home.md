@@ -68,6 +68,32 @@ Paso 10
 
 Paso 11
 
+<a href="https://ibb.co/i8OoCy"><img src="https://preview.ibb.co/h7e6zd/paso_11.png" alt="paso_11" border="0"></a>
 
+Paso 12
 
+<a href="https://ibb.co/ehoxpd"><img src="https://preview.ibb.co/fEOV9d/paso_12.png" alt="paso_12" border="0"></a>
 
+Paso 13
+
+<a href="https://ibb.co/gaqMFJ"><img src="https://preview.ibb.co/h0ixpd/paso_13.png" alt="paso_13" border="0"></a>
+
+Paso 14
+
+<a href="https://ibb.co/jmaGhy"><img src="https://preview.ibb.co/bJ3QaJ/paso_14.png" alt="paso_14" border="0"></a>
+
+Paso 15
+
+<a href="https://ibb.co/fQR09d"><img src="https://preview.ibb.co/mhnU2y/paso_15.png" alt="paso_15" border="0"></a>
+
+Paso 16
+
+<a href="https://ibb.co/gjiDUd"><img src="https://preview.ibb.co/hP2kaJ/paso_16.png" alt="paso_16" border="0"></a>
+
+Paso 17
+
+<a href="https://ibb.co/gqaXNy"><img src="https://preview.ibb.co/kpnOUd/paso_17.png" alt="paso_17" border="0"></a>
+
+Paso 18
+
+<a href="https://ibb.co/fkwvaJ"><img src="https://preview.ibb.co/eUVz2y/paso_18.png" alt="paso_18" border="0"></a>
