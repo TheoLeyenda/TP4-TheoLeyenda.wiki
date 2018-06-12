@@ -97,3 +97,15 @@ Paso 17
 Paso 18
 
 <a href="https://ibb.co/fkwvaJ"><img src="https://preview.ibb.co/eUVz2y/paso_18.png" alt="paso_18" border="0"></a>
+
+Paso 19
+
+<a href="https://ibb.co/f1qcpd"><img src="https://preview.ibb.co/dDo8vJ/paso_19.png" alt="paso_19" border="0"></a><br /><a target='_blank' href='https://deleteacc.com/d'>deactivate account</a><br />
+
+Paso 20
+
+<a href="https://ibb.co/fM32Ny"><img src="https://preview.ibb.co/kNzbhy/paso_20.png" alt="paso_20" border="0"></a>
+
+Paso 21
+
+<a href="https://ibb.co/hPy2Ny"><img src="https://preview.ibb.co/m8jyvJ/paso_21.png" alt="paso_21" border="0"></a>
