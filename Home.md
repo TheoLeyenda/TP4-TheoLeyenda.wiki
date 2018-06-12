@@ -56,4 +56,18 @@ Paso 7
 
 Paso 8
 
+<a href="https://ibb.co/e9syCy"><img src="https://preview.ibb.co/bSqksy/paso_8.png" alt="paso_8" border="0"></a><br /><a target='_blank' href='https://deleteacc.com/youtube'>how to delete my youtube account</a><br />
+
+Paso 9
+
+<a href="https://ibb.co/d7k75J"><img src="https://preview.ibb.co/mxRrXy/paso_9.png" alt="paso_9" border="0"></a>
+
+Paso 10
+
+<a href="https://ibb.co/iqADed"><img src="https://preview.ibb.co/cR6mzd/paso_10.png" alt="paso_10" border="0"></a>
+
+Paso 11
+
+
+
 
