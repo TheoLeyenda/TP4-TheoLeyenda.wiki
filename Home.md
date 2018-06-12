@@ -45,3 +45,15 @@ Paso 4
 Paso 5
 
 <a href="https://ibb.co/idh4kJ"><img src="https://preview.ibb.co/gxOYed/paso_5.png" alt="paso_5" border="0"></a>
+
+Paso 6
+
+<a href="https://ibb.co/mpJukJ"><img src="https://preview.ibb.co/nNtS5J/paso_6.png" alt="paso_6" border="0"></a>
+
+Paso 7
+
+<a href="https://ibb.co/f7sWXy"><img src="https://preview.ibb.co/heT5sy/paso_7.png" alt="paso_7" border="0"></a>
+
+Paso 8
+
+
