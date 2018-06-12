@@ -26,3 +26,14 @@ ACLARACIÓN: Este proyecto también viene con otro proyecto(Consigna1) de ejempl
 
 **Instalacion de librerias**: para instalar esta libreria se debe hacer lo siguiente...
 
+Paso 1
+
+<a href="https://ibb.co/iOVh5J"><img src="https://preview.ibb.co/hNm0sy/paso_1.png" alt="paso_1" border="0"></a>
+
+Paso 2
+
+<a href="https://ibb.co/dd8PKd"><img src="https://preview.ibb.co/fpKmXy/paso_2.png" alt="paso_2" border="0"></a>
+
+Paso 3
+
+<a href="https://ibb.co/kj0qQJ"><img src="https://preview.ibb.co/bzJMXy/paso_3.png" alt="paso_3" border="0"></a>
